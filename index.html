@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devang v.k — Video Editor &amp; Colourist</title>
+<meta name="description" content="Freelance video editor and colourist. Reels, YouTube Shorts and social content with cinematic visuals and precise colour grading.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark"></span>Devang v.k</a>
+    <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <a class="btn" href="#contact">Let’s Talk ↗</a>
+  </div>
+</nav>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="avail"><i></i><span class="eyebrow">Video editor &amp; colourist</span></div>
+      <h1>Visual stories <span>crafted to connect.</span></h1>
+      <p class="lead">I edit Reels, YouTube Shorts, and social content with focus on cinematic visuals, engaging storytelling and precise colour grading. Turning raw footage into polished videos that leave an impression.</p>
+      <div class="actions">
+        <a class="btn" href="#work">View My Work ↓</a>
+        <a class="btn light" href="#contact">Get a Quote ↗</a>
+      </div>
+    </div>
+    <div class="stage">
+      <!-- To show your showreel: add data-video="https://www.youtube.com/embed/VIDEO_ID" and put a thumbnail at images/reel.jpg -->
+      <div class="reel" data-video="https://drive.google.com/file/d/1-SKqp7S2cWX_SuiA9m09lR6Rx-201_wA/view?usp=drive_link" role="button" tabindex="0" aria-label="Play showreel">
+        <img src="images/reel.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.remove()">
+        <span class="play"></span><small>sample reel</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">01 / Portfolio</div>
+      <h2>Selected Work</h2>
+      <p>A collection of visual stories, creative edits and cinematic colour work. Each project reflects my approach to storytelling, pacing and detail.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="pill" data-f="all" aria-pressed="true">All</button>
+      <button class="pill" data-f="social" aria-pressed="false">social media</button>
+      <button class="pill" data-f="cinematic" aria-pressed="false">cinematic</button>
+      <button class="pill" data-f="colour" aria-pressed="false">Colour grading</button>
+    </div>
+    <!--
+      EACH CARD: set data-video to your YouTube/Vimeo embed link (e.g. https://www.youtube.com/embed/VIDEO_ID),
+      add a thumbnail in images/ (video1.jpg ...), change the title, and set data-cat to social, cinematic or colour.
+    -->
+    <div class="grid">
+      <button class="card" data-cat="social" data-video="https://drive.google.com/file/d/1qCHg4ZhYVdCANIs-ZhJw81Xl4zI1N62X/view?usp=drive_link"><div class="media"><img src="images/video1.jpg" alt="" onerror="this.remove()"><span class="play"></span></div><h3>VIDEO 1</h3></button>
+      <button class="card" data-cat="social" data-video="https://drive.google.com/file/d/1xgaFuLyTtZRLXQ8OkSBpfu9XAY8km6mT/view?usp=drive_link"><div class="media"><img src="images/video2.jpg" alt="" onerror="this.remove()"><span class="play"></span></div><h3>VIDEO 2</h3></button>
+      <button class="card" data-cat="cinematic" data-video="https://drive.google.com/file/d/1P-D8zhqdYnbNz_-DuRKkmTtt-SReC93Y/view?usp=drive_link"><div class="media"><img src="images/video3.jpg" alt="" onerror="this.remove()"><span class="play"></span></div><h3>VIDEO 3</h3></button>
+      <button class="card" data-cat="colour" data-video="https://drive.google.com/file/d/1U5Gp76l26TLb9N0X8tyoNxT-Px0ncrvw/view?usp=drive_link"><div class="media"><img src="images/video4.jpg" alt="" onerror="this.remove()"><span class="play"></span></div><h3>VIDEO 4</h3></button>
+      <button class="card" data-cat="social" data-video="https://drive.google.com/file/d/1pNDeAvx0U0dM2ZmDt4zIrHeiAgXM7Sq4/view?usp=drive_link"><div class="media"><img src="images/video5.jpg" alt="" onerror="this.remove()"><span class="play"></span></div><h3>VIDEO 5</h3></button>
+      <button class="card" data-cat="cinematic" data-video="https://drive.google.com/file/d/16Jw6V1jbFQe4KLEECbJmupU7F9rxbZ_N/view?usp=drive_link"><div class="media"><img src="images/video6.jpg" alt="" onerror="this.remove()"><span class="play"></span></div><h3>VIDEO 6</h3></button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="portrait"><img src="images/image1.jpeg" alt="Portrait of Devang" onerror="this.remove()"></div>
+    <div>
+      <div class="eyebrow">02 / About me</div>
+      <h2>Hi, I’m Devang.</h2>
+      <p class="bio">I’m a freelance video editor and colourist specializing in engaging, high-quality video content. I transform raw footage into polished, story-driven edits through creative pacing, cinematic colour grading, sound design and attention to detail. From short-form content to social media videos, I focus on making every frame count.</p>
+      <div class="stats">
+        <div><b>50+</b><span>Videos edited</span></div>
+        <div><b>1+</b><span>Years of experience</span></div>
+        <div><b>20+</b><span>Happy clients</span></div>
+        <div><b>100%</b><span>Ontime delivery</span></div>
+      </div>
+      <div class="tools">
+        <h4>My editing toolkit</h4>
+        <div class="badges">
+          <span class="badge"><i>▲</i>DaVinci Resolve</span>
+          <span class="badge"><i class="ae">Ae</i>After Effects</span>
+          <span class="badge"><i>✂</i>CapCut</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="say">
+  <div class="wrap">
+    <h2>Good editing is more than just cuts.</h2>
+    <p>I focus on the little details that make a video memorable: storytelling, pacing, sound design and colour. Every project gets the attention it deserves.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="banner">
+      <div class="eyebrow">05 / Contact</div>
+      <h2>Let’s talk about your next edit.</h2>
+      <p>Tell me what you’re making, where it’ll run, and when you need it.</p>
+    </div>
+    <div class="cwrap">
+      <form class="panel" id="msgForm">
+        <h3>Send me a message</h3>
+        <p class="sub">Tell me about your project and I’ll get back to you by email.</p>
+        <div class="row">
+          <label>Name<input name="name" placeholder="Your name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" placeholder="you@example.com" required autocomplete="email"></label>
+        </div>
+        <label>Message<textarea name="message" placeholder="What are you making, where will it run, and when do you need it?" required></textarea></label>
+        <button class="btn" type="submit">Send message ↗</button>
+      </form>
+      <div class="direct">
+        <h3>Or reach me directly</h3>
+        <a class="panel link" href="mailto:devangvk6@gmail.com">
+          <span class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <div><small>EMAIL</small><strong>devangvk6@gmail.com</strong></div><em>↗</em>
+        </a>
+        <a class="panel link" href="https://linkedin.com/in/devangvk" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+          <div><small>LINKEDIN</small><strong>linkedin.com/in/devangvk</strong></div><em>↗</em>
+        </a>
+        <a class="panel link" href="https://www.instagram.com/devangv.k" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span>
+          <div><small>INSTAGRAM</small><strong>@devangv.k</strong></div><em>↗</em>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Devang v.k</b><a href="#top">Back to top ↑</a></div></footer>
+
+<dialog id="player"><button class="close" aria-label="Close video">×</button><div id="slot"></div></dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
